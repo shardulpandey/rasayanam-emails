@@ -35,6 +35,9 @@
   <button class="on" data-email="order-confirmation" role="tab" aria-selected="true">Order confirmation</button>
   <button data-email="shipped" role="tab" aria-selected="false">Shipped</button>
   <button data-email="out-for-delivery" role="tab" aria-selected="false">Out for delivery</button>
+  <button data-email="delivered" role="tab" aria-selected="false">Delivered</button>
+  <button data-email="cancelled-prepaid" role="tab" aria-selected="false">Cancelled (prepaid)</button>
+  <button data-email="cancelled-cod" role="tab" aria-selected="false">Cancelled (COD)</button>
 </nav>
 <div class="view">
   <button class="on" data-view="desktop">Desktop</button>
@@ -48,7 +51,10 @@
   var info = {
     'order-confirmation': 'Sent when the order is placed. Shopify: <b>Order confirmation</b>. <a href="order-confirmation.html" target="_blank" rel="noopener">Open on its own</a>',
     'shipped': 'Sent when the order is shipped. Shopify: <b>Shipping confirmation</b>. <a href="shipped.html" target="_blank" rel="noopener">Open on its own</a>',
-    'out-for-delivery': 'Sent when the courier is out for delivery. Shopify: <b>Out for delivery</b>. <a href="out-for-delivery.html" target="_blank" rel="noopener">Open on its own</a>'
+    'out-for-delivery': 'Sent when the courier is out for delivery. Shopify: <b>Out for delivery</b>. <a href="out-for-delivery.html" target="_blank" rel="noopener">Open on its own</a>',
+    'delivered': 'Sent when the order is delivered. Shopify: <b>Delivered</b>. <a href="delivered.html" target="_blank" rel="noopener">Open on its own</a>',
+    'cancelled-prepaid': 'Sent when a prepaid order is cancelled (one Shopify email, <b>Order canceled</b>, switches itself between prepaid and COD). The amount is the refund. <a href="cancelled-prepaid.html" target="_blank" rel="noopener">Open on its own</a>',
+    'cancelled-cod': 'The same <b>Order canceled</b> email for a COD order: no refund strip or refund line. <a href="cancelled-cod.html" target="_blank" rel="noopener">Open on its own</a>'
   };
   var frame = document.getElementById('frame'), meta = document.getElementById('meta');
   function fit() {
